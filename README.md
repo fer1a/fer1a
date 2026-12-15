@@ -30,6 +30,7 @@
   <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" height="40" alt="mariadb logo"/>
   <img width="12">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" height="35" alt="linux logo"/>
+  <img src="http://www.w3.org/2000/svg" height="40" alt="C logo" />
 </div>
 
 ###
