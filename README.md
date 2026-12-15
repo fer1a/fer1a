@@ -38,9 +38,10 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-  <a href="https://codepen.io/fer1a" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="fer1a" height="30"></a>
+  <a href="mailto:feriarcamila@gmail.com?subject=Contacto%20desde%20README"><img src="https://cdn.simpleicons.org/gmail/EA4335" align="center" alt="Gmail" height="30" /></a>
+  <a href="https://codepen.io/fer1a" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="Codepen" height="30"></a>
   <img width="12">
-  <a href="https://linkedin.com/in/fer1a" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="fer1a" height="30"></a>
+  <a href="https://linkedin.com/in/fer1a" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Linkedin" height="30"></a>
   <img width="12">
-  <a href="https://discord.gg/https://discord.gg/QtPhegBM" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="https://discord.gg/QtPhegBM" height="30"></a>
+  <a href="https://discord.gg/https://discord.gg/QtPhegBM" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="Discord" height="30"></a>
 </p>
