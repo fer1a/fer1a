@@ -39,6 +39,7 @@
 <h3 align="left">Connect with me:</h3>
 <p align="left">
   <a href="mailto:feriarcamila@gmail.com?subject=Contacto%20desde%20README" target="blank"><img src="https://cdn.simpleicons.org/gmail/EA4335" align="center" alt="Gmail" height="30" /></a>
+  <img width="12">
   <a href="https://codepen.io/fer1a" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="Codepen" height="30"></a>
   <img width="12">
   <a href="https://linkedin.com/in/fer1a" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Linkedin" height="30"></a>
